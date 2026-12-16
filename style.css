@@ -1,0 +1,10 @@
+:root { --bg: #fbfbfc; --fg: #1c2230; --muted: #5d6576; --line: #dde1e8; --accent: #2f55c9; }
+@media (prefers-color-scheme: dark) { :root { --bg: #14171e; --fg: #e5e8ef; --muted: #9aa2b3; --line: #2c3240; --accent: #8aa6ff; } }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.8 "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 48px max(16px, env(safe-area-inset-left)) 72px; }
+h1 { font-size: 1.6rem; line-height: 1.4; margin: 0 0 8px; }
+h2 { font-size: 1.1rem; margin: 2em 0 0.4em; }
+p, li { color: var(--fg); }
+.meta { color: var(--muted); font-size: 0.9rem; }
+a { color: var(--accent); }
+nav { border-top: 1px solid var(--line); margin-top: 3em; padding-top: 1em; font-size: 0.9rem; }
